@@ -71,6 +71,34 @@ N=6 sizes, counts, checksums, and verification results.
 [`spra-summary.json`](../words/spra-summary.json) and
 `words/spra-manifest.jsonl.xz` cover the N>=9 SPRA corpus separately.
 
+## Almanac update: November 21, 2026
+
+The [Superpermutation Almanac](https://superpermutations.com/api/words) update
+adds every missing strict record improvement dated after the last corpus
+commit, `93e7a2b` (October 27, 2026; October 28 at 02:17:17 UTC), for N<=12.
+It also adds just the current shortest N=13 record, W-0129. Tied words and
+N=14 records are outside this update. Records already present are preserved.
+
+| N | Added words | Shortest added length |
+| --- | ---: | ---: |
+| 9 | 2 | 408,717 |
+| 11 | 4 | 43,930,517 |
+| 12 | 10 | 522,736,409 |
+| 13 | 1 | 6,747,791,494 |
+
+The 17 downloads were decoded with the site's MIT-licensed Detour 1.0.0 tool,
+relabeled from zero-based to one-based symbols, and encoded as SPRA 0.2 with
+the smallest fitting field width and `xz -T1 -6e`. All conversions used pipes;
+expanded words were never saved to disk. Each archive passed strict SPRA
+decoding, exact length and source SHA-256 checks after inverse relabeling, and
+full `paint-waste -s` coverage with no missing permutations.
+
+The [update manifest](../words/almanac-update-2026-11-21.json) records the source
+word IDs, dates, credited authors, notes, download hashes, one-based word and
+archive hashes, codec settings, coverage statistics, and omitted records.
+The Almanac data are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## Build the SPRA decoder
 
 Run all examples in WSL/Linux Bash from the repository root.
@@ -112,7 +140,7 @@ bash docs/unpack-corpus.sh
 bash docs/unpack-corpus.sh all build/unpacked-all
 ```
 
-The complete materialized corpus is about 38.9 GB of symbols, plus filesystem
+The N>=9 SPRA portion alone expands to about 151.7 GB of symbols, plus filesystem
 overhead. Choose an alphabet or stream a single word to use less disk space.
 
 ## Stream a word without extracting files

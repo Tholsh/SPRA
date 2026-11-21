@@ -21,6 +21,12 @@ expressions and streams SPRA output, including an N=14 import and benchmarks.
 
 [`words/`](words/) groups words by alphabet size, from `5` through `14`, then by word length: `words/N/LENGTH/`. For example, the recursive N=5 word is [`words/5/153/153-recursive.txt`](words/5/153/153-recursive.txt). Through **N=9**, every `.txt` file contains exactly one superpermutation, using one-based labels `123…N`. This is also where Collections retain their own folders inside the length folder, such as `words/6/872/872-treelike/872-00001.txt` (length and source ordinal). Existing individual word filenames are retained. Repeated occurrences from different sources are preserved.
 
+The [November 21, 2026 Almanac update](docs/corpus.md#almanac-update-november-21-2026)
+adds 17 SPRA words: all missing record improvements since the previous update
+for N<=12, plus the current shortest N=13 record. Its
+[manifest](words/almanac-update-2026-11-21.json) includes attribution, hashes,
+and full coverage checks.
+
 ## Reduced-alphabet binary files
 
 [`tools/reduced_codec.cpp`](tools/reduced_codec.cpp) encodes SPRA **0.2**, applying RLE directly to `(clean-run depth, signed copy offset)` tuples before packing. `(r,0)` repeats the last ordinary tuple r additional times; `(0,0)` stays literal and the maximal-depth zero-offset token is reserved for extensions. RLE is always active. Fields have 4 bits, or 6 when 4 cannot hold the word (encode then prints a note); `--bits 4` or `--bits 6` forces one width. Physical tokens occupy 8 or 12 bits. Decode detects width and also reads old version `0x01` files; `decode --strict` accepts only the canonical file of a word (the one encode writes without `--bits`). Both commands write **only their result to stdout**. Decode restores the normalized word without a final newline. N may be 1 through 32; logical field ranges remain strict.
