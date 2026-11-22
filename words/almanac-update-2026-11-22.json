@@ -1,0 +1,942 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-22T17:49:26.302334+00:00",
+  "api_retrieved_at": "2026-11-22T17:44:42.413142+00:00",
+  "previous_api_snapshot_sha256": "75275e98229d01ea099ecdda9b904b187ac16140cb7a65327c51adb0f6abf007",
+  "selection": "Strict record IDs newly listed since the previous API snapshot; all n<=12 and only the shortest new n=13 record.",
+  "source": "https://superpermutations.com/api/words",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "baseline_commit": "f364958b4d6b1f486f3b81296a3a986707bcfbb4",
+  "scope": "Missing strict record improvements since the last corpus update; one current n=13 record; no n=14 imports. Ties are excluded.",
+  "api_snapshot_sha256": "4be56e8393a25c99dbbc73be4d69d599684f2de5f9444457e2746aa27eccaf0c",
+  "detour_source": {
+    "url": "https://superpermutations.com/tools/detour-source.tar.gz",
+    "sha256": "fa715832cec9585011d1f14cc12864f692a38106acc2fa85dfb1201669026e8d",
+    "version": "1.0.0"
+  },
+  "already_present": [],
+  "summary": {
+    "added_records": 7,
+    "archive_bytes": 1925168,
+    "word_symbols": 9884205611,
+    "added_records_by_n": {
+      "12": 6,
+      "13": 1
+    }
+  },
+  "verification_tools": {
+    "codec_source_sha256": "950fa27f3d9caae92fa95a72cd9dfd75cc6d1d42715f24a329a1e88700aafa3a",
+    "word_state_source_sha256": "31179abc204770985c95a21d517e46304561b3811c24782cc197de3e91c7f4b2",
+    "coverage_source_sha256": "cede097dc85ade76b72fada04f9ad4929fb5020a8856d8054a5d2b7cbcfabbdd",
+    "regression_command": "make test",
+    "regression_passed": true
+  },
+  "omitted_n13_records": [
+    {
+      "id": "W-0139",
+      "n": 13,
+      "length": 6747791491,
+      "sha256": "2acc8cc615eb9c4be92f462a5928c240c471d729d179537068b99a9f923a469f",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 3,
+      "repeated_occurrences": 1801631,
+      "credited": [
+        {
+          "name": "Jakub Halfar",
+          "github_username": "jhalfar"
+        }
+      ],
+      "date": "2026-11-22T04:21:00Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T04:21:00Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Starts from the (7,4) block of Jay Pantone's [W-0129](https://superpermutations.com/w/W-0129), which he found by running my block search further. My start plan for that block is 69 letters shorter than his. On it I ran his recipe, rounds of segment insertion with moves of equal length, first on the CPU and then on the card with three-, four- and five-cut insertion, and went from 6,747,792,471 to 6,747,791,491.",
+      "url": "https://superpermutations.com/w/W-0139"
+    },
+    {
+      "id": "W-0141",
+      "n": 13,
+      "length": 6747788631,
+      "sha256": "ef6bae8c7fc4a14dc33e468505d15ea0e7dc7f41092a2b3aa4173f52d4de2f03",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 2860,
+      "repeated_occurrences": 1802825,
+      "credited": [
+        {
+          "name": "William Echols",
+          "github_username": "williamechols"
+        }
+      ],
+      "date": "2026-11-22T09:10:27Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T09:10:27Z",
+      "source": "site",
+      "source_url": null,
+      "note": "New closed trails on the selection of Jay Pantone's 6,747,791,494 (Jakub Halfar's selection N with Pantone's block): closed walks joined by the move of Theo H.'s W-0136, written with Halfar's plan13n.py. Found using Fable 5.2.",
+      "url": "https://superpermutations.com/w/W-0141"
+    },
+    {
+      "id": "W-0145",
+      "n": 13,
+      "length": 6747788556,
+      "sha256": "15e1560e20482aa8f4eaf5946a61803b9cc133f0f23a211b5778727ea0a350b7",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 75,
+      "repeated_occurrences": 1802824,
+      "credited": [
+        {
+          "name": "Jay Pantone",
+          "github_username": "jaypantone"
+        }
+      ],
+      "date": "2026-11-22T16:10:07Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T16:10:07Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Starting from William Echols\u2019s W-0141, we recovered its native selection from the rotation runs in the word. Echols had joined walks in Jay Pantone\u2019s W-0129 using Tholsh\u2019s exchanges. We kept Echols\u2019s 5,516 completed trails and chose new openings and a new order with three rounds of Halfar\u2019s assignment algorithm, saving 68 letters. Cutting that order at expensive joins and relocating runs with their openings fixed saved seven more, for a total improvement of 75.",
+      "url": "https://superpermutations.com/w/W-0145"
+    }
+  ],
+  "omitted_n14_records": [
+    {
+      "id": "W-0135",
+      "n": 14,
+      "length": 93904739772,
+      "sha256": "c7a245ef7aa3b7e07b151f74675ef295e6c116d0b340c5dbdfd5cb28be839f6d",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 255,
+      "repeated_occurrences": 19846348,
+      "credited": [
+        {
+          "name": "Jakub Halfar",
+          "github_username": "jhalfar"
+        }
+      ],
+      "date": "2026-11-21T16:05:53Z",
+      "date_precision": "day",
+      "received_at": "2026-11-21T16:05:53Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Continues my [W-0134](https://superpermutations.com/w/W-0134): the same reordering of the pieces of Jay Pantone's [W-0127](https://superpermutations.com/w/W-0127) with his reordering move from [W-0107](https://superpermutations.com/w/W-0107), over zones of the order whose borders move every round, run longer, reached 93,904,739,846. That word had 74 redundant letters: every permutation is still there without them. Removing them gives 93,904,739,772.",
+      "url": "https://superpermutations.com/w/W-0135"
+    },
+    {
+      "id": "W-0143",
+      "n": 14,
+      "length": 93904739747,
+      "sha256": "c12cf85ef72c5c0c74ac81ae9199b4b2f44bf449e8003a4b8fb25d87cdff3307",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 25,
+      "repeated_occurrences": 19846348,
+      "credited": [
+        {
+          "name": "Jay Pantone",
+          "github_username": "jaypantone"
+        }
+      ],
+      "date": "2026-11-22T13:02:21Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T13:02:21Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Starting from Halfar\u2019s W-0135, successive reorderings at cuts of weight five and weight four saved 22 letters. We cut that word again at steps of weight five or higher. Reordering the resulting 33,772 pieces saved three more letters, bringing the total gain over W-0135 to 25.",
+      "url": "https://superpermutations.com/w/W-0143"
+    }
+  ],
+  "imports": [
+    {
+      "id": "W-0136",
+      "n": 12,
+      "length": 522736406,
+      "sha256": "6bf1ef85a2cc52add9238329a7c3129e06ef9c0fd76a8dc9d3215a33441a1558",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 3,
+      "repeated_occurrences": 177523,
+      "credited": [
+        {
+          "name": "Tholsh",
+          "github_username": "Tholsh"
+        }
+      ],
+      "date": "2026-11-22T01:45:34Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T01:45:34Z",
+      "source": "site",
+      "source_url": null,
+      "note": "# A superpermutation of length 522,736,406 on 12 symbols\r\n\r\nFound with the help of ChatGPT\r\n\r\nWe improve the 522,736,409-letter benchmark from Halfar's E selection by three letters, using Pantone's completion construction with a modified native selection. We optimize selection, monodromy, opening phase and placement jointly, rather than minimize charge before arrangement.\r\n\r\n## Finding the selection\r\n\r\nFor 12 symbols, the native selection occupies 9! = 362,880 cyclic classes on ten symbols. Each active row has a visible grade v and contributes charge 10-v. Completing the selection produces closed trails through the required permutations. Writing F3 = 12! + 11! + 10! = 522,547,200, the literal length is F3 + Q + J, where Q is the native charge and J is the net cost of opening and joining the completed trails. A selection with lower Q need not yield a shorter word: many independent trails can impose incompatible overlaps.\r\n\r\nWe lift the fiber construction used at n=11 into 504-class packets at n=12. The small packets are screened using charge, closed-walk monodromy and a global Kraft-trie model of compatible boundary overlaps. The trie prices help reject false winners whose apparent charge advantage disappears during completion. This is a restricted screening model, not a proof of the unrestricted optimum. Candidate selections are completed and assessed using literal overlaps.\r\n\r\nE contains 48 independently closed residual fibers and an interconnected core spanning 672 fibers. The independent fibers admit occupation-preserving alphabet relabelings, but the core cannot be changed one fiber at a time without breaking closure. We therefore treat complete closed-walk footprints and groups of interacting walks as compound fibers. Balanced successor exchanges preserve the occupied cyclic classes while changing how the row walks close and how their ports compose under completion.\r\n\r\nThe first successful core selection has charge 182,632 and 2,904 completed trails. We then examine 1,306 balanced exchange alternatives. Two compound replacements, each involving five original closed walks, change 28 row assignments in total. They add 80 units of charge but remove 72 completed trails. When evaluated against the actual arrangement, their joint placement and opening phases reduce the length from 522,736,550 to 522,736,530. The final selection has Q = 182,712 and 2,832 trails, of which 2,352 are rowless and 480 are active.\r\n\r\n## Arranging the completed trails\r\n\r\nFor each trail we retain a library of legal opening phases, including cuts at steps of weights 3, 2 and 1. A state s determines the opened word W(s), its extra cyclic overhang, and its incoming and outgoing literal keys. For a fixed order, a min-plus dynamic program computes the exact optimum over the enumerated states:\r\n\r\nD_i(s) = |W_i(s)| + min_t [D_(i-1)(t) - overlap(W_(i-1)(t), W_i(s))].\r\n\r\nPrefix/suffix indexes replace the quadratic comparison of every pair of cut states. The indexes support overlaps through 15 symbols, although the useful matches depend on the actual word. The outer search changes the order; each move is evaluated with phase choices reopened around its affected boundaries. Several separated cuts divide the path into segments. We construct a phase-aware connection-cost matrix, solve an assignment on these segments and patch subtours to obtain one connected path. Directed three-edge moves, four-edge exchanges and bounded searches over longer alternating successor cycles improve the patched assignment. Forced kicks disrupt existing connections, and temporary increases in length permit escape from local minima. We also test multiple-path intermediates and alternate path endpoints before rejoining.\r\n\r\nSPRA provides a compact representation of the word and accelerates repeated construction and inspection. A repeat audit identifies redundant permutation windows inside trails and enables additional legal opening states. The final arrangement passes 522,736,495, 479, 472, 467, 443 and 423, then ties 409 before a last reconnection reaches 406.\r\n\r\n## Where the three letters come from\r\n\r\nRelative to E (Q = 182,112, J = 7,097, 3,648 completed trails), the modified selection spends 600 extra letters in native charge but saves 603 letters in cuts and joins. It eliminates 816 completed trails. Thus the final literal length is\r\n\r\n522,547,200 + 182,712 + 6,494 = 522,736,406.\r\n\r\nAn independent literal scan finds all 479,001,600 distinct permutations in 479,179,123 clean windows, with zero missing and 177,523 repeated occurrences. The SPRA archive decodes to the identical literal word.\r\n\r\nThis is a computational improvement within Pantone's construction, building on Halfar's E selection, generalized row grades and trail arrangement techniques. The result is an upper bound, not a claim of optimality. AI-assisted exploration, implementation and search are used throughout.",
+      "url": "https://superpermutations.com/w/W-0136",
+      "path": "words/12/522736406/superpermutation-12-522736406.spra.xz",
+      "spra_version": "0.2",
+      "field_bits": 6,
+      "logical_tuples": 43557272,
+      "label_base": 1,
+      "xz_options": [
+        "-T1",
+        "-6e"
+      ],
+      "archive_bytes": 115844,
+      "archive_sha256": "de235851620a5c38b7a53e14ec4dc18dd10481c79ab12b09a13c369304869078",
+      "download": {
+        "name": "W-0136.detour",
+        "compression": "detour",
+        "size": 42000,
+        "encoded_sha256": "297d0c3dfda45a8ccecda32b576e5191a72c9d08ce65a5831ebb4a3b373bd944",
+        "metadata": {
+          "schema_version": 1,
+          "format": "detour",
+          "encoded_sha256": "297d0c3dfda45a8ccecda32b576e5191a72c9d08ce65a5831ebb4a3b373bd944",
+          "encoded_size": 42000,
+          "word_length": 522736406,
+          "word_sha256": "6bf1ef85a2cc52add9238329a7c3129e06ef9c0fd76a8dc9d3215a33441a1558",
+          "detour": {
+            "version": 1,
+            "n": 12,
+            "alphabet": "0123456789AB",
+            "length": 522736406,
+            "sha256": "6bf1ef85a2cc52add9238329a7c3129e06ef9c0fd76a8dc9d3215a33441a1558",
+            "tokens": 1067102,
+            "starts": 1,
+            "literal_bytes": 0,
+            "steps_by_weight": [
+              439262290,
+              36282785,
+              3631221,
+              1214,
+              277,
+              1091,
+              64,
+              41,
+              97,
+              29,
+              11,
+              2
+            ],
+            "detours_by_weight": [
+              1,
+              33,
+              1065148,
+              304,
+              274,
+              1095,
+              66,
+              41,
+              96,
+              30,
+              11,
+              2
+            ]
+          }
+        },
+        "text_download": null,
+        "download": "https://superpermutations.com/w/W-0136/download"
+      },
+      "verification": {
+        "length": 522736406,
+        "one_based_sha256": "f2e683157d72091ae9655de20a672a4f3860ccc107482a7231878d3df380b8bc",
+        "source_sha256_after_inverse_relabel": "6bf1ef85a2cc52add9238329a7c3129e06ef9c0fd76a8dc9d3215a33441a1558",
+        "strict_decode": true,
+        "coverage": {
+          "length": "522736406",
+          "symbols": "522736406",
+          "n": "12",
+          "windows": "522736395",
+          "dirty": "43557272",
+          "clean": "479179123",
+          "max_dirty_run": "11",
+          "max_clean_run": "14",
+          "dirty_runs": "39916832",
+          "clean_runs": "39916833",
+          "required_permutations": "479001600",
+          "distinct_permutations": "479001600",
+          "missing_permutations": "0",
+          "repeated_permutation_windows": "177523",
+          "valid_superpermutation": "1"
+        }
+      }
+    },
+    {
+      "id": "W-0137",
+      "n": 12,
+      "length": 522736195,
+      "sha256": "25af040018c354605e967277f62e86af5aa15ac5e0ae1bbaf698baf5a965379c",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 211,
+      "repeated_occurrences": 177552,
+      "credited": [
+        {
+          "name": "Jay Pantone",
+          "github_username": "jaypantone"
+        }
+      ],
+      "date": "2026-11-22T03:57:18Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T03:57:18Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Starting from Tholsh\u2019s W-0136, we changed the trail order and openings with Halfar\u2019s trailsearch and removed five redundant letters to reach 522,736,344. A second trail search on that word reached 522,736,293. Three-cut segment insertion saved another 97 letters, and removing the final symbol gave 522,736,195, a gain of 211 over W-0136.",
+      "url": "https://superpermutations.com/w/W-0137",
+      "path": "words/12/522736195/superpermutation-12-522736195.spra.xz",
+      "spra_version": "0.2",
+      "field_bits": 6,
+      "logical_tuples": 43557032,
+      "label_base": 1,
+      "xz_options": [
+        "-T1",
+        "-6e"
+      ],
+      "archive_bytes": 116632,
+      "archive_sha256": "dfc304cbddc773011c924fd9ea9ea4bc0afaa467ff426a1b7aa20552defc1971",
+      "download": {
+        "name": "W-0137.detour",
+        "compression": "detour",
+        "size": 43032,
+        "encoded_sha256": "619f2f619e05dc68d430f589aa17856ae5d2ffc635fb2b128fc0e6484440ffe3",
+        "metadata": {
+          "schema_version": 1,
+          "format": "detour",
+          "encoded_sha256": "619f2f619e05dc68d430f589aa17856ae5d2ffc635fb2b128fc0e6484440ffe3",
+          "encoded_size": 43032,
+          "word_length": 522736195,
+          "word_sha256": "25af040018c354605e967277f62e86af5aa15ac5e0ae1bbaf698baf5a965379c",
+          "detour": {
+            "version": 1,
+            "n": 12,
+            "alphabet": "0123456789AB",
+            "length": 522736195,
+            "sha256": "25af040018c354605e967277f62e86af5aa15ac5e0ae1bbaf698baf5a965379c",
+            "tokens": 1067448,
+            "starts": 1,
+            "literal_bytes": 0,
+            "steps_by_weight": [
+              439262337,
+              36282589,
+              3631510,
+              940,
+              659,
+              985,
+              25,
+              21,
+              41,
+              26,
+              15,
+              3
+            ],
+            "detours_by_weight": [
+              0,
+              16,
+              1065432,
+              219,
+              658,
+              986,
+              30,
+              20,
+              41,
+              26,
+              16,
+              3
+            ]
+          }
+        },
+        "text_download": null,
+        "download": "https://superpermutations.com/w/W-0137/download"
+      },
+      "verification": {
+        "length": 522736195,
+        "one_based_sha256": "9046a02e661cee765dcdd963a6dac5cb76b21f7e7ab8e80dd4b41e0ecf302389",
+        "source_sha256_after_inverse_relabel": "25af040018c354605e967277f62e86af5aa15ac5e0ae1bbaf698baf5a965379c",
+        "strict_decode": true,
+        "coverage": {
+          "length": "522736195",
+          "symbols": "522736195",
+          "n": "12",
+          "windows": "522736184",
+          "dirty": "43557032",
+          "clean": "479179152",
+          "max_dirty_run": "11",
+          "max_clean_run": "13",
+          "dirty_runs": "39916814",
+          "clean_runs": "39916815",
+          "required_permutations": "479001600",
+          "distinct_permutations": "479001600",
+          "missing_permutations": "0",
+          "repeated_permutation_windows": "177552",
+          "valid_superpermutation": "1"
+        }
+      }
+    },
+    {
+      "id": "W-0140",
+      "n": 12,
+      "length": 522736146,
+      "sha256": "4c103820a4cc4d88bc4f4fc323a057533d7e2ce95b46b6d269f706afe1e43d31",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 49,
+      "repeated_occurrences": 177572,
+      "credited": [
+        {
+          "name": "Jakub Halfar",
+          "github_username": "jhalfar"
+        }
+      ],
+      "date": "2026-11-22T08:37:33Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T08:37:33Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Starts from Jay Pantone's [W-0137](https://superpermutations.com/w/W-0137), on Tholsh's selection from [W-0136](https://superpermutations.com/w/W-0136). I alternated segment insertion with moves of equal length on the card and an exact flow model over the openings and the order of the closed trails, and changed the selection by 16 successor exchanges that merge walks and remove closed trails. A dynamic program over the opening phases of the trails, as in Tholsh's note, and a trail search took it the rest of the way to 522,736,146.",
+      "url": "https://superpermutations.com/w/W-0140",
+      "path": "words/12/522736146/superpermutation-12-522736146.spra.xz",
+      "spra_version": "0.2",
+      "field_bits": 6,
+      "logical_tuples": 43556963,
+      "label_base": 1,
+      "xz_options": [
+        "-T1",
+        "-6e"
+      ],
+      "archive_bytes": 111024,
+      "archive_sha256": "7caa37a76356cbb45da8e9a7a4a33c3867797cd24f9f83ce9b6868ea90bba952",
+      "download": {
+        "name": "W-0140.detour",
+        "compression": "detour",
+        "size": 42864,
+        "encoded_sha256": "e78cdbdd86f272a9702528047a69dde1b58e7186adc839ef95014b75aa81db1d",
+        "metadata": {
+          "schema_version": 1,
+          "format": "detour",
+          "encoded_sha256": "e78cdbdd86f272a9702528047a69dde1b58e7186adc839ef95014b75aa81db1d",
+          "encoded_size": 42864,
+          "word_length": 522736146,
+          "word_sha256": "4c103820a4cc4d88bc4f4fc323a057533d7e2ce95b46b6d269f706afe1e43d31",
+          "detour": {
+            "version": 1,
+            "n": 12,
+            "alphabet": "0123456789AB",
+            "length": 522736146,
+            "sha256": "4c103820a4cc4d88bc4f4fc323a057533d7e2ce95b46b6d269f706afe1e43d31",
+            "tokens": 1067363,
+            "starts": 1,
+            "literal_bytes": 0,
+            "steps_by_weight": [
+              439262357,
+              36282580,
+              3631509,
+              1146,
+              329,
+              1107,
+              42,
+              30,
+              34,
+              29,
+              7,
+              1
+            ],
+            "detours_by_weight": [
+              0,
+              16,
+              1065492,
+              267,
+              332,
+              1107,
+              45,
+              31,
+              34,
+              28,
+              9,
+              1
+            ]
+          }
+        },
+        "text_download": null,
+        "download": "https://superpermutations.com/w/W-0140/download"
+      },
+      "verification": {
+        "length": 522736146,
+        "one_based_sha256": "6fc6172112ab670ae0cf638574241e29413e581a467d36de9f7fe9a17791d70d",
+        "source_sha256_after_inverse_relabel": "4c103820a4cc4d88bc4f4fc323a057533d7e2ce95b46b6d269f706afe1e43d31",
+        "strict_decode": true,
+        "coverage": {
+          "length": "522736146",
+          "symbols": "522736146",
+          "n": "12",
+          "windows": "522736135",
+          "dirty": "43556963",
+          "clean": "479179172",
+          "max_dirty_run": "11",
+          "max_clean_run": "13",
+          "dirty_runs": "39916814",
+          "clean_runs": "39916815",
+          "required_permutations": "479001600",
+          "distinct_permutations": "479001600",
+          "missing_permutations": "0",
+          "repeated_permutation_windows": "177572",
+          "valid_superpermutation": "1"
+        }
+      }
+    },
+    {
+      "id": "W-0142",
+      "n": 12,
+      "length": 522736145,
+      "sha256": "cf8326ad8f9c80041af97af7dc5d132bce7161eecbf9bd14746e3b98041b2e89",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 1,
+      "repeated_occurrences": 177572,
+      "credited": [
+        {
+          "name": "Jay Pantone",
+          "github_username": "jaypantone"
+        }
+      ],
+      "date": "2026-11-22T13:01:31Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T13:01:31Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Starting from Jakub Halfar\u2019s W-0140, a three-cut move exchanges the first 458 trail events with the next 1,823. Reopening two trails costs one letter, while the new joins save two, shortening the word by one.",
+      "url": "https://superpermutations.com/w/W-0142",
+      "path": "words/12/522736145/superpermutation-12-522736145.spra.xz",
+      "spra_version": "0.2",
+      "field_bits": 6,
+      "logical_tuples": 43556962,
+      "label_base": 1,
+      "xz_options": [
+        "-T1",
+        "-6e"
+      ],
+      "archive_bytes": 113656,
+      "archive_sha256": "d18328442b5e43cab1d888503043b5eeabaec27dc298bb8476bece1cbaaebaa7",
+      "download": {
+        "name": "W-0142.detour",
+        "compression": "detour",
+        "size": 43032,
+        "encoded_sha256": "539ecc3d469e778bdc0cf6c67083fdf34db01f74b9a8579a208e06df97cc2c34",
+        "metadata": {
+          "schema_version": 1,
+          "format": "detour",
+          "encoded_sha256": "539ecc3d469e778bdc0cf6c67083fdf34db01f74b9a8579a208e06df97cc2c34",
+          "encoded_size": 43032,
+          "word_length": 522736145,
+          "word_sha256": "cf8326ad8f9c80041af97af7dc5d132bce7161eecbf9bd14746e3b98041b2e89",
+          "detour": {
+            "version": 1,
+            "n": 12,
+            "alphabet": "0123456789AB",
+            "length": 522736145,
+            "sha256": "cf8326ad8f9c80041af97af7dc5d132bce7161eecbf9bd14746e3b98041b2e89",
+            "tokens": 1067366,
+            "starts": 1,
+            "literal_bytes": 0,
+            "steps_by_weight": [
+              439262357,
+              36282579,
+              3631510,
+              1146,
+              328,
+              1107,
+              43,
+              31,
+              34,
+              29,
+              7,
+              0
+            ],
+            "detours_by_weight": [
+              0,
+              16,
+              1065495,
+              267,
+              331,
+              1107,
+              46,
+              32,
+              34,
+              28,
+              9,
+              0
+            ]
+          }
+        },
+        "text_download": null,
+        "download": "https://superpermutations.com/w/W-0142/download"
+      },
+      "verification": {
+        "length": 522736145,
+        "one_based_sha256": "649604598b2f43385d83c9301cf9148192171f3dfc9a5188e11360167c04e6b7",
+        "source_sha256_after_inverse_relabel": "cf8326ad8f9c80041af97af7dc5d132bce7161eecbf9bd14746e3b98041b2e89",
+        "strict_decode": true,
+        "coverage": {
+          "length": "522736145",
+          "symbols": "522736145",
+          "n": "12",
+          "windows": "522736134",
+          "dirty": "43556962",
+          "clean": "479179172",
+          "max_dirty_run": "10",
+          "max_clean_run": "13",
+          "dirty_runs": "39916814",
+          "clean_runs": "39916815",
+          "required_permutations": "479001600",
+          "distinct_permutations": "479001600",
+          "missing_permutations": "0",
+          "repeated_permutation_windows": "177572",
+          "valid_superpermutation": "1"
+        }
+      }
+    },
+    {
+      "id": "W-0144",
+      "n": 12,
+      "length": 522736144,
+      "sha256": "4669bde245aa7d3972ad84f9b9ae969a19bf872174dba06d686f30f406d0665f",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 1,
+      "repeated_occurrences": 177572,
+      "credited": [
+        {
+          "name": "Jay Pantone",
+          "github_username": "jaypantone"
+        }
+      ],
+      "date": "2026-11-22T16:06:20Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T16:06:20Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Starting from Jay Pantone\u2019s W-0142 on Jakub Halfar\u2019s W-0140 selection, we applied two four-row successor switches to the same 57,820-class walk. Together they turn its three completed trails into one at unchanged native charge. We replaced those trails in W-0142, chose an opening for the new cycle and rejoined the surrounding pieces to tie 522,736,145. A three-cut segment insertion with a changed trail opening then saved one more letter.",
+      "url": "https://superpermutations.com/w/W-0144",
+      "path": "words/12/522736144/superpermutation-12-522736144.spra.xz",
+      "spra_version": "0.2",
+      "field_bits": 6,
+      "logical_tuples": 43556961,
+      "label_base": 1,
+      "xz_options": [
+        "-T1",
+        "-6e"
+      ],
+      "archive_bytes": 114672,
+      "archive_sha256": "ce98643542034869f60c38ac343bf26d0e15c8f27af2be696bf618f5bc8caa35",
+      "download": {
+        "name": "W-0144.detour",
+        "compression": "detour",
+        "size": 42444,
+        "encoded_sha256": "10b3719cefe19f40979431c04ec87ef1203da5307c5e526f9e48353739f84dbe",
+        "metadata": {
+          "schema_version": 1,
+          "format": "detour",
+          "encoded_sha256": "10b3719cefe19f40979431c04ec87ef1203da5307c5e526f9e48353739f84dbe",
+          "encoded_size": 42444,
+          "word_length": 522736144,
+          "word_sha256": "4669bde245aa7d3972ad84f9b9ae969a19bf872174dba06d686f30f406d0665f",
+          "detour": {
+            "version": 1,
+            "n": 12,
+            "alphabet": "0123456789AB",
+            "length": 522736144,
+            "sha256": "4669bde245aa7d3972ad84f9b9ae969a19bf872174dba06d686f30f406d0665f",
+            "tokens": 1067361,
+            "starts": 1,
+            "literal_bytes": 0,
+            "steps_by_weight": [
+              439262357,
+              36282582,
+              3631507,
+              1146,
+              328,
+              1107,
+              42,
+              30,
+              38,
+              26,
+              8,
+              0
+            ],
+            "detours_by_weight": [
+              0,
+              16,
+              1065490,
+              267,
+              331,
+              1107,
+              45,
+              32,
+              36,
+              26,
+              10,
+              0
+            ]
+          }
+        },
+        "text_download": null,
+        "download": "https://superpermutations.com/w/W-0144/download"
+      },
+      "verification": {
+        "length": 522736144,
+        "one_based_sha256": "8fcad8a623fe81e50f190b51c4f8324cfce9ca10c507edf6ea6830430593f553",
+        "source_sha256_after_inverse_relabel": "4669bde245aa7d3972ad84f9b9ae969a19bf872174dba06d686f30f406d0665f",
+        "strict_decode": true,
+        "coverage": {
+          "length": "522736144",
+          "symbols": "522736144",
+          "n": "12",
+          "windows": "522736133",
+          "dirty": "43556961",
+          "clean": "479179172",
+          "max_dirty_run": "10",
+          "max_clean_run": "13",
+          "dirty_runs": "39916814",
+          "clean_runs": "39916815",
+          "required_permutations": "479001600",
+          "distinct_permutations": "479001600",
+          "missing_permutations": "0",
+          "repeated_permutation_windows": "177572",
+          "valid_superpermutation": "1"
+        }
+      }
+    },
+    {
+      "id": "W-0146",
+      "n": 12,
+      "length": 522736133,
+      "sha256": "c8885b6e1534224cee097a26c02fde4af06a7e6a8609095d9bb30df314318a7e",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 11,
+      "repeated_occurrences": 177576,
+      "credited": [
+        {
+          "name": "Jakub Halfar",
+          "github_username": "jhalfar"
+        }
+      ],
+      "date": "2026-11-22T16:12:34Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T16:12:34Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Continues my [W-0140](https://superpermutations.com/w/W-0140), which starts from Jay Pantone's [W-0137](https://superpermutations.com/w/W-0137) on Tholsh's selection. More rounds of the exact flow model over the openings and the order of the closed trails, an assignment of trail segments with patching and a dynamic program over opening phases, both after Tholsh's [W-0136](https://superpermutations.com/w/W-0136) note, took it to 522,736,133.",
+      "url": "https://superpermutations.com/w/W-0146",
+      "path": "words/12/522736133/superpermutation-12-522736133.spra.xz",
+      "spra_version": "0.2",
+      "field_bits": 6,
+      "logical_tuples": 43556946,
+      "label_base": 1,
+      "xz_options": [
+        "-T1",
+        "-6e"
+      ],
+      "archive_bytes": 116824,
+      "archive_sha256": "6ccd9925df2264056b8bfa181474a83943124a7def351a4f7e3c57898ae07880",
+      "download": {
+        "name": "W-0146.detour",
+        "compression": "detour",
+        "size": 42928,
+        "encoded_sha256": "20dffd0bfd44bf3427778a1e9e425f78af6689caaa279e86873a3498cabe6cab",
+        "metadata": {
+          "schema_version": 1,
+          "format": "detour",
+          "encoded_sha256": "20dffd0bfd44bf3427778a1e9e425f78af6689caaa279e86873a3498cabe6cab",
+          "encoded_size": 42928,
+          "word_length": 522736133,
+          "word_sha256": "c8885b6e1534224cee097a26c02fde4af06a7e6a8609095d9bb30df314318a7e",
+          "detour": {
+            "version": 1,
+            "n": 12,
+            "alphabet": "0123456789AB",
+            "length": 522736133,
+            "sha256": "c8885b6e1534224cee097a26c02fde4af06a7e6a8609095d9bb30df314318a7e",
+            "tokens": 1067265,
+            "starts": 1,
+            "literal_bytes": 0,
+            "steps_by_weight": [
+              439262360,
+              36282598,
+              3631519,
+              1150,
+              222,
+              1181,
+              47,
+              36,
+              31,
+              25,
+              6,
+              0
+            ],
+            "detours_by_weight": [
+              0,
+              17,
+              1065477,
+              212,
+              227,
+              1180,
+              51,
+              36,
+              32,
+              25,
+              7,
+              0
+            ]
+          }
+        },
+        "text_download": null,
+        "download": "https://superpermutations.com/w/W-0146/download"
+      },
+      "verification": {
+        "length": 522736133,
+        "one_based_sha256": "53cb250ac8f1c61db6d11fd7b20695c81c0f00f0940b034901a08dc299f525ba",
+        "source_sha256_after_inverse_relabel": "c8885b6e1534224cee097a26c02fde4af06a7e6a8609095d9bb30df314318a7e",
+        "strict_decode": true,
+        "coverage": {
+          "length": "522736133",
+          "symbols": "522736133",
+          "n": "12",
+          "windows": "522736122",
+          "dirty": "43556946",
+          "clean": "479179176",
+          "max_dirty_run": "10",
+          "max_clean_run": "13",
+          "dirty_runs": "39916815",
+          "clean_runs": "39916816",
+          "required_permutations": "479001600",
+          "distinct_permutations": "479001600",
+          "missing_permutations": "0",
+          "repeated_permutation_windows": "177576",
+          "valid_superpermutation": "1"
+        }
+      }
+    },
+    {
+      "id": "W-0147",
+      "n": 13,
+      "length": 6747788442,
+      "sha256": "0dc4140b6a6ab7b70d8c5ba6a80f3d9a054e9ef6e843c5eeb8d01975f478151d",
+      "is_record": true,
+      "tie": false,
+      "letters_saved": 114,
+      "repeated_occurrences": 1802829,
+      "credited": [
+        {
+          "name": "Jakub Halfar",
+          "github_username": "jhalfar"
+        }
+      ],
+      "date": "2026-11-22T16:13:07Z",
+      "date_precision": "day",
+      "received_at": "2026-11-22T16:13:07Z",
+      "source": "site",
+      "source_url": null,
+      "note": "Starts from William Echols's [W-0141](https://superpermutations.com/w/W-0141). I read its selection off the word and merged more of its closed walks with the successor exchanges of Tholsh's [W-0136](https://superpermutations.com/w/W-0136), choosing merges that cost no charge and judging each one by the length of the rebuilt word; that saved 179 letters. A dynamic program over the opening phases of the trails and an assignment of trail segments with patching, both after Tholsh's note, saved ten more.",
+      "url": "https://superpermutations.com/w/W-0147",
+      "path": "words/13/6747788442/superpermutation-13-6747788442.spra.xz",
+      "spra_version": "0.2",
+      "field_bits": 6,
+      "logical_tuples": 518964801,
+      "label_base": 1,
+      "xz_options": [
+        "-T1",
+        "-6e"
+      ],
+      "archive_bytes": 1236516,
+      "archive_sha256": "4ccf9d70c898e110d36473da24c367d2c7056c01eceaebd8e8bbac80d56fdd65",
+      "download": {
+        "name": "W-0147.detour",
+        "compression": "detour",
+        "size": 239468,
+        "encoded_sha256": "cee2756f523f142793f3405c891b1cd8efb96c4f79fd7bab174fd49cda778589",
+        "metadata": {
+          "schema_version": 1,
+          "format": "detour",
+          "encoded_sha256": "cee2756f523f142793f3405c891b1cd8efb96c4f79fd7bab174fd49cda778589",
+          "encoded_size": 239468,
+          "word_length": 6747788442,
+          "word_sha256": "0dc4140b6a6ab7b70d8c5ba6a80f3d9a054e9ef6e843c5eeb8d01975f478151d",
+          "detour": {
+            "version": 1,
+            "n": 13,
+            "alphabet": "0123456789ABC",
+            "length": 6747788442,
+            "sha256": "0dc4140b6a6ab7b70d8c5ba6a80f3d9a054e9ef6e843c5eeb8d01975f478151d",
+            "tokens": 11723168,
+            "starts": 1,
+            "literal_bytes": 0,
+            "steps_by_weight": [
+              5749822029,
+              439045814,
+              39952129,
+              2701,
+              24,
+              34,
+              370,
+              348,
+              48,
+              48,
+              36,
+              36,
+              11
+            ],
+            "detours_by_weight": [
+              0,
+              0,
+              11722205,
+              7,
+              24,
+              34,
+              370,
+              348,
+              48,
+              48,
+              36,
+              36,
+              11
+            ]
+          }
+        },
+        "text_download": null,
+        "download": "https://superpermutations.com/w/W-0147/download"
+      },
+      "verification": {
+        "length": 6747788442,
+        "one_based_sha256": "9f1da51641634c2389a10a52e3e47a80b012b523ded2314c74fd0b57597d81db",
+        "source_sha256_after_inverse_relabel": "0dc4140b6a6ab7b70d8c5ba6a80f3d9a054e9ef6e843c5eeb8d01975f478151d",
+        "strict_decode": true,
+        "coverage": {
+          "length": "6747788442",
+          "symbols": "6747788442",
+          "n": "13",
+          "windows": "6747788430",
+          "dirty": "518964801",
+          "clean": "6228823629",
+          "max_dirty_run": "12",
+          "max_clean_run": "14",
+          "dirty_runs": "479001599",
+          "clean_runs": "479001600",
+          "required_permutations": "6227020800",
+          "distinct_permutations": "6227020800",
+          "missing_permutations": "0",
+          "repeated_permutation_windows": "1802829",
+          "valid_superpermutation": "1"
+        }
+      }
+    }
+  ],
+  "final_api_check": {
+    "retrieved_at": "2026-11-22T17:49:22.237031+00:00",
+    "snapshot_sha256": "4be56e8393a25c99dbbc73be4d69d599684f2de5f9444457e2746aa27eccaf0c",
+    "all_new_n_le_12_records_covered": true,
+    "single_n13_record_is_current": true
+  },
+  "previous_api_snapshot_at": "2026-11-21T16:10:15Z"
+}

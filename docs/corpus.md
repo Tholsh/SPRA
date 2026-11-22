@@ -71,6 +71,33 @@ N=6 sizes, counts, checksums, and verification results.
 [`spra-summary.json`](../words/spra-summary.json) and
 `words/spra-manifest.jsonl.xz` cover the N>=9 SPRA corpus separately.
 
+## Almanac update: November 22, 2026
+
+Comparing the [Almanac word API](https://superpermutations.com/api/words) with
+the previous update's November 21 snapshot adds these seven record words:
+
+| N | Record | Length | Credited author |
+| --- | --- | ---: | --- |
+| 12 | [W-0136](https://superpermutations.com/w/W-0136) | 522,736,406 | Tholsh |
+| 12 | [W-0137](https://superpermutations.com/w/W-0137) | 522,736,195 | Jay Pantone |
+| 12 | [W-0140](https://superpermutations.com/w/W-0140) | 522,736,146 | Jakub Halfar |
+| 12 | [W-0142](https://superpermutations.com/w/W-0142) | 522,736,145 | Jay Pantone |
+| 12 | [W-0144](https://superpermutations.com/w/W-0144) | 522,736,144 | Jay Pantone |
+| 12 | [W-0146](https://superpermutations.com/w/W-0146) | 522,736,133 | Jakub Halfar |
+| 13 | [W-0147](https://superpermutations.com/w/W-0147) | 6,747,788,442 | Jakub Halfar |
+
+The update includes every newly listed strict record improvement for N<=12,
+and only the shortest new N=13 record. N=14 records and ties are excluded.
+All seven words use one-based SPRA 0.2 with the smallest fitting field width
+and `xz -T1 -6e`. Streaming conversion avoids saving expanded word files.
+Strict decoding, exact source SHA-256 checks after inverse relabeling, and
+full permutation coverage checks passed for every archive.
+
+The [November 22 manifest](../words/almanac-update-2026-11-22.json) records
+attribution, source notes, download and archive hashes, one-based word hashes,
+codec settings, full coverage statistics, and the omitted N=13/N=14 records.
+The source data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## Almanac update: November 21, 2026
 
 The [Superpermutation Almanac](https://superpermutations.com/api/words) update
@@ -93,9 +120,8 @@ expanded words were never saved to disk. Each archive passed strict SPRA
 decoding, exact length and source SHA-256 checks after inverse relabeling, and
 full `paint-waste -s` coverage with no missing permutations.
 
-The [update manifest](../words/almanac-update-2026-11-21.json) records the source
-word IDs, dates, credited authors, notes, download hashes, one-based word and
-archive hashes, codec settings, coverage statistics, and omitted records.
+Source word IDs, credited authors, notes, and original word hashes are available
+through the [Almanac word API](https://superpermutations.com/api/words).
 The Almanac data are licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -140,7 +166,7 @@ bash docs/unpack-corpus.sh
 bash docs/unpack-corpus.sh all build/unpacked-all
 ```
 
-The N>=9 SPRA portion alone expands to about 151.7 GB of symbols, plus filesystem
+The N>=9 SPRA portion alone expands to about 161.6 GB of symbols, plus filesystem
 overhead. Choose an alphabet or stream a single word to use less disk space.
 
 ## Stream a word without extracting files

@@ -21,11 +21,10 @@ expressions and streams SPRA output, including an N=14 import and benchmarks.
 
 [`words/`](words/) groups words by alphabet size, from `5` through `14`, then by word length: `words/N/LENGTH/`. For example, the recursive N=5 word is [`words/5/153/153-recursive.txt`](words/5/153/153-recursive.txt). Through **N=9**, every `.txt` file contains exactly one superpermutation, using one-based labels `123…N`. This is also where Collections retain their own folders inside the length folder, such as `words/6/872/872-treelike/872-00001.txt` (length and source ordinal). Existing individual word filenames are retained. Repeated occurrences from different sources are preserved.
 
-The [November 21, 2026 Almanac update](docs/corpus.md#almanac-update-november-21-2026)
-adds 17 SPRA words: all missing record improvements since the previous update
-for N<=12, plus the current shortest N=13 record. Its
-[manifest](words/almanac-update-2026-11-21.json) includes attribution, hashes,
-and full coverage checks.
+The [November 22, 2026 Almanac update](docs/corpus.md#almanac-update-november-22-2026)
+adds seven SPRA words: six new N=12 record improvements and the current shortest
+N=13 record. Its [manifest](words/almanac-update-2026-11-22.json) includes
+attribution, hashes, and full coverage checks. Earlier record words are retained.
 
 ## Reduced-alphabet binary files
 
