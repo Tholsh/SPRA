@@ -71,59 +71,11 @@ N=6 sizes, counts, checksums, and verification results.
 [`spra-summary.json`](../words/spra-summary.json) and
 `words/spra-manifest.jsonl.xz` cover the N>=9 SPRA corpus separately.
 
-## Almanac update: November 22, 2026
+As maintainers, we aim to update the corpus sporadically as new records become
+available. See the Git history for individual additions.
 
-Comparing the [Almanac word API](https://superpermutations.com/api/words) with
-the previous update's November 21 snapshot adds these seven record words:
-
-| N | Record | Length | Credited author |
-| --- | --- | ---: | --- |
-| 12 | [W-0136](https://superpermutations.com/w/W-0136) | 522,736,406 | Tholsh |
-| 12 | [W-0137](https://superpermutations.com/w/W-0137) | 522,736,195 | Jay Pantone |
-| 12 | [W-0140](https://superpermutations.com/w/W-0140) | 522,736,146 | Jakub Halfar |
-| 12 | [W-0142](https://superpermutations.com/w/W-0142) | 522,736,145 | Jay Pantone |
-| 12 | [W-0144](https://superpermutations.com/w/W-0144) | 522,736,144 | Jay Pantone |
-| 12 | [W-0146](https://superpermutations.com/w/W-0146) | 522,736,133 | Jakub Halfar |
-| 13 | [W-0147](https://superpermutations.com/w/W-0147) | 6,747,788,442 | Jakub Halfar |
-
-The update includes every newly listed strict record improvement for N<=12,
-and only the shortest new N=13 record. N=14 records and ties are excluded.
-All seven words use one-based SPRA 0.2 with the smallest fitting field width
-and `xz -T1 -6e`. Streaming conversion avoids saving expanded word files.
-Strict decoding, exact source SHA-256 checks after inverse relabeling, and
-full permutation coverage checks passed for every archive.
-
-The [November 22 manifest](../words/almanac-update-2026-11-22.json) records
-attribution, source notes, download and archive hashes, one-based word hashes,
-codec settings, full coverage statistics, and the omitted N=13/N=14 records.
-The source data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
-## Almanac update: November 21, 2026
-
-The [Superpermutation Almanac](https://superpermutations.com/api/words) update
-adds every missing strict record improvement dated after the last corpus
-commit, `93e7a2b` (October 27, 2026; October 28 at 02:17:17 UTC), for N<=12.
-It also adds just the current shortest N=13 record, W-0129. Tied words and
-N=14 records are outside this update. Records already present are preserved.
-
-| N | Added words | Shortest added length |
-| --- | ---: | ---: |
-| 9 | 2 | 408,717 |
-| 11 | 4 | 43,930,517 |
-| 12 | 10 | 522,736,409 |
-| 13 | 1 | 6,747,791,494 |
-
-The 17 downloads were decoded with the site's MIT-licensed Detour 1.0.0 tool,
-relabeled from zero-based to one-based symbols, and encoded as SPRA 0.2 with
-the smallest fitting field width and `xz -T1 -6e`. All conversions used pipes;
-expanded words were never saved to disk. Each archive passed strict SPRA
-decoding, exact length and source SHA-256 checks after inverse relabeling, and
-full `paint-waste -s` coverage with no missing permutations.
-
-Source word IDs, credited authors, notes, and original word hashes are available
-through the [Almanac word API](https://superpermutations.com/api/words).
-The Almanac data are licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Record data from the [Superpermutation Almanac](https://superpermutations.com/)
+are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Build the SPRA decoder
 
@@ -166,7 +118,7 @@ bash docs/unpack-corpus.sh
 bash docs/unpack-corpus.sh all build/unpacked-all
 ```
 
-The N>=9 SPRA portion alone expands to about 161.6 GB of symbols, plus filesystem
+The N>=9 SPRA portion alone expands to about 186.3 GB of symbols, plus filesystem
 overhead. Choose an alphabet or stream a single word to use less disk space.
 
 ## Stream a word without extracting files
