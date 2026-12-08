@@ -118,7 +118,7 @@ bash docs/unpack-corpus.sh
 bash docs/unpack-corpus.sh all build/unpacked-all
 ```
 
-The N>=9 SPRA portion alone expands to about 186.3 GB of symbols, plus filesystem
+The N>=9 SPRA portion alone expands to about 187.9 GB of symbols, plus filesystem
 overhead. Choose an alphabet or stream a single word to use less disk space.
 
 ## Stream a word without extracting files
